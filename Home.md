@@ -139,7 +139,7 @@ models:
     id: qwen2.5-coder:14b
 ```
 
-See [Configuration](docs/configuration.md) for all provider types, model fields, limit overrides, sandbox settings, sub-agent config, and environment variables.
+See [Configuration](configuration.md) for all provider types, model fields, limit overrides, sandbox settings, sub-agent config, and environment variables.
 
 ## Built-in tools
 
@@ -167,7 +167,7 @@ When a sandboxed tool attempts to write to a file outside the workspace, the use
 
 **Platform support**: Linux only (automatic detection; sandboxing is disabled on macOS and Windows).
 
-For configuration, environment variable filtering, mount layout, and troubleshooting, see [docs/tool-sandboxing.md](docs/tool-sandboxing.md).
+For configuration, environment variable filtering, mount layout, and troubleshooting, see [docs/tool-sandboxing.md](tool-sandboxing.md).
 
 ## Context management
 
@@ -177,7 +177,7 @@ Local LLMs have limited context windows — often measured in tens of thousands 
 
 **Per-source byte budgets** cap each context source (preamble, agent summaries, skills, tool results, conversation history) so no single category can crowd out the others. **Compaction** kicks in when estimated prompt tokens reach 70% of the context window: older turns are summarised by the model into a compact durable prefix, then dropped from the live history.
 
-See [docs/context-management.md](docs/context-management.md) for the full reference.
+See [docs/context-management.md](context-management.md) for the full reference.
 
 ## Sub-agent delegation
 
@@ -192,7 +192,7 @@ Delegation is steiner's primary context management strategy. `steiner` exposes s
 | `verify` | Run tests, linters, builds, or other checks and report pass or fail | No |
 | `follow_up` | Resume an existing sub-agent session by agent ID with a new user message | No |
 
-See [docs/sub-agent-delegation.md](docs/sub-agent-delegation.md) for full documentation, including per-agent tool allowlists and safety restrictions.
+See [docs/sub-agent-delegation.md](sub-agent-delegation.md) for full documentation, including per-agent tool allowlists and safety restrictions.
 
 ## Optional features
 
@@ -206,13 +206,13 @@ advisor:
   model: advisor-model
 ```
 
-See [Advisor](docs/advisor.md) for configuration options and behavior reference.
+See [Advisor](advisor.md) for configuration options and behavior reference.
 
 ### Cache hit rate tracking
 
 Token-weighted prompt-cache hit rate, always-on with no configuration. Surfaces in the sidebar and via the `/cache-stats` overlay command.
 
-See [Cache Stats](docs/cache-stats.md) for the metric definition, storage format, and privacy notes.
+See [Cache Stats](cache-stats.md) for the metric definition, storage format, and privacy notes.
 
 ### Oneshot mode
 
@@ -227,7 +227,7 @@ oneshot:
     review: ""
 ```
 
-See [Oneshot Mode](docs/oneshot.md) for invocation, configuration, and resume behaviour.
+See [Oneshot Mode](oneshot.md) for invocation, configuration, and resume behaviour.
 
 ### Desktop notifications
 
@@ -238,19 +238,19 @@ desktop_notifications:
   enabled: true
 ```
 
-See [Desktop Notifications](docs/desktop-notifications.md) for platform support and configuration.
+See [Desktop Notifications](desktop-notifications.md) for platform support and configuration.
 
 ### Other features
 
-These features are documented in [Optional Features](docs/optional-features.md):
+These features are documented in [Optional Features](optional-features.md):
 
-- [**`cave_human`**](docs/optional-features.md#cave_human) — terse output with anti-AI-writing style instruction
-- [**Accent colour**](docs/optional-features.md#accent-colour) — customizable TUI accent with 13 presets and `/accent` picker
-- [**Web search**](docs/optional-features.md#web-search) — model-facing search tool with Google, Kagi, Brave, and SearXNG backends
-- [**Image paste**](docs/optional-features.md#image-paste) — Ctrl+V image input with auto-resize and token accounting
-- [**Conversation forking**](docs/optional-features.md#conversation-forking) — fork live or saved sessions into independent copies
-- [**Code simplification**](docs/optional-features.md#code-simplification) — parallel sub-agent analysis for reuse, simplification, efficiency, and altitude
-- [**Codex OAuth**](docs/optional-features.md#codex-oauth) — use OpenAI Codex subscription models without a separate API key
+- [**`cave_human`**](optional-features.md#cave_human) — terse output with anti-AI-writing style instruction
+- [**Accent colour**](optional-features.md#accent-colour) — customizable TUI accent with 13 presets and `/accent` picker
+- [**Web search**](optional-features.md#web-search) — model-facing search tool with Google, Kagi, Brave, and SearXNG backends
+- [**Image paste**](optional-features.md#image-paste) — Ctrl+V image input with auto-resize and token accounting
+- [**Conversation forking**](optional-features.md#conversation-forking) — fork live or saved sessions into independent copies
+- [**Code simplification**](optional-features.md#code-simplification) — parallel sub-agent analysis for reuse, simplification, efficiency, and altitude
+- [**Codex OAuth**](optional-features.md#codex-oauth) — use OpenAI Codex subscription models without a separate API key
 
 ## Self-update
 
