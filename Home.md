@@ -316,7 +316,7 @@ See [Desktop Notifications](desktop-notifications.md) for platform support and c
 These features are documented in [Optional Features](optional-features.md):
 
 - [**`cave_human`**](optional-features.md#cave_human) — terse output with anti-AI-writing style instruction
-- [**Accent colour**](optional-features.md#accent-colour) — customizable TUI accent with 13 presets and `/accent` picker
+- [**Accent colour**](optional-features.md#accent-colour) — customizable TUI accent with 20 presets and `/accent` picker
 - [**Web search**](optional-features.md#web-search) — model-facing search tool with Google, Kagi, Brave, and SearXNG backends
 - [**Image paste and recall**](optional-features.md#image-paste) — Ctrl+V image input with auto-resize, token accounting, and vision sub-agent re-examination
 - [**Conversation forking**](optional-features.md#conversation-forking) — fork live or saved sessions into independent copies
