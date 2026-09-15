@@ -6,7 +6,7 @@ Steiner automatically manages the model's context window so you never hit a hard
 
 Context management runs on three lines of defense, in order of preference:
 
-1. **Delegation** — work delegated to a sub-agent never enters the parent context at all. Only a compact result envelope (`output`, `status`, and an optional `reason`) returns to the parent. This is the most effective defense; see [Sub-agent delegation](sub-agent-delegation.md) for the orchestrator role that gives the model this rationale directly.
+1. **Delegation** — work delegated to a sub-agent never enters the parent context at all. Only a compact result envelope (`output`, `status`, and an optional `reason`) returns to the parent. This is the most effective defense; see [Sub-agent delegation](user-sub-agent-delegation) for the orchestrator role that gives the model this rationale directly.
 2. **Per-source byte budgets** — when context does accumulate, each source (skills, project context) is capped so no single source dominates.
 3. **Compaction** — when the conversation reaches approximately 70% of the context window, older turns are automatically summarised and replaced with a compact handoff.
 
@@ -32,10 +32,10 @@ Auto-compaction is never steered; it always uses an empty steering value.
 
 Steiner captures the local calendar date when a session or standalone run begins — for example, `Current date: 2026-09-13 (BST, UTC+01:00), recorded when this session started.` — and includes it in every request. The date is captured only once per session identity (new session, resume, or fork uses a fresh capture), and per standalone exec or oneshot run; within a session it remains fixed even as wall-clock time advances.
 
-The session date does not count against context budgets and is always delivered in full. Because it sits after all static cached sources (preamble, tools, project context, skills) and before the conversation, a date change only invalidates the date line and conversation replay — the system preamble and static prefix remain cached.
+The session date does not count against context budgets and is always delivered in full. See [Context Management Internals](internals-context-management#session-date-assembly) for prompt-cache placement mechanics.
 
 ## What you can do
 
 Nothing is required — context management is fully automatic. Persist important state to disk or git when it needs to survive the current session.
 
-For the full assembly pipeline, budget tables, and escalation policy, see [Context Management Internals](context-management-internals.md).
+For the full assembly pipeline, budget tables, and escalation policy, see [Context Management Internals](internals-context-management).
