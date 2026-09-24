@@ -14,6 +14,7 @@ A minimal, local-first Go coding agent with bounded context and sandboxed execut
 - Bounded context through delegation, budgets, and compaction. See [Context management](user-context-management).
 - Structured tools, optional language-server and MCP integrations. See [Tools](user-tools), [LSP](user-lsp), and [MCP](user-mcp).
 - Plan/build execution modes and resumable autonomous runs. See [Execution modes](user-execution-modes) and [Oneshot](user-oneshot).
+- Static, read-only security audits of a diff or repository, with adversarial verification. See [Security audit](user-security-audit).
 - Sandboxed commands by default. See [Sandboxing](user-sandboxing).
 - Optional advisor, model discovery, image input, notifications, and cache statistics. See [Optional features](user-optional-features).
 
