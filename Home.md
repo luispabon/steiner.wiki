@@ -12,7 +12,7 @@ A minimal, local-first Go coding agent with bounded context and sandboxed execut
 
 - Local and cloud providers with one configuration shape. See [Configuration](user-configuration).
 - Bounded context through delegation, budgets, and compaction. See [Context management](user-context-management).
-- Structured tools, optional language-server and MCP integrations. See [Tools](user-tools), [LSP](user-lsp), and [MCP](user-mcp).
+- Structured tools, optional language-server and MCP integrations. Read output omits line numbers by default; set `line_numbers: true` to include them. See [Tools](user-tools), [LSP](user-lsp), and [MCP](user-mcp).
 - Plan/build execution modes and resumable autonomous runs. See [Execution modes](user-execution-modes) and [Oneshot](user-oneshot).
 - Static, read-only security audits of a diff or repository, with adversarial verification. See [Security audit](user-security-audit).
 - Sandboxed commands by default. See [Sandboxing](user-sandboxing).
