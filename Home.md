@@ -10,7 +10,7 @@ A minimal, local-first Go coding agent with bounded context and sandboxed execut
 
 ## Features
 
-- Local and cloud providers with one configuration shape. See [Configuration](user-configuration).
+- Local and cloud providers with one configuration shape, including the unofficial Claude subscription provider. See [Configuration](user-configuration) and [Claude subscription](user-claude-subscription).
 - Bounded context through delegation, budgets, and compaction. See [Context management](user-context-management).
 - Async sub-agents: in interactive sessions `sub_agent` and `follow_up` return an ack immediately and each result arrives later as a separate message, so you can keep talking to the orchestrator while the conversation shows a Waiting state. In async sessions, calls sharing a `group` label deliver their results together; blocking calls return per-call. See [Sub-agent delegation](user-sub-agent-delegation).
 - Structured tools, optional language-server and MCP integrations. Read output omits line numbers by default; set `line_numbers: true` to include them. See [Tools](user-tools), [LSP](user-lsp), and [MCP](user-mcp).

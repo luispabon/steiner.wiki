@@ -7,6 +7,7 @@ Steiner is a local-first Go coding agent with bounded context and sandboxed exec
 - [Installation](user-installation)
 - [Getting started](user-getting-started)
 - [Provider and model setup](user-provider-and-model-setup)
+- [Claude subscription](user-claude-subscription)
 
 ## User documentation
 
