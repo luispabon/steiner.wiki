@@ -26,6 +26,7 @@ Steiner is a local-first Go coding agent with bounded context and sandboxed exec
 - [Advisor](user-advisor)
 - [Security audit](user-security-audit)
 - [Cache stats](user-cache-stats)
+- [Subscription usage dashboard](user-usage-dashboard)
 - [Optional features](user-optional-features)
 - [Desktop notifications](user-desktop-notifications)
 - [Images](user-images)
