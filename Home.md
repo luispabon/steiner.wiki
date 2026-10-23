@@ -18,6 +18,7 @@ A minimal, local-first Go coding agent with bounded context and sandboxed execut
 - Static, read-only security audits of a diff or repository, with adversarial verification. See [Security audit](user-security-audit).
 - Sandboxed commands by default. See [Sandboxing](user-sandboxing).
 - Model and profile pickers on `alt+m` and `alt+p`, usable with a draft or during a run. Switching models in a conversation asks for confirmation, since it invalidates the prompt cache. See [Provider and model setup](user-provider-and-model-setup).
+- Internal error log: recent TUI developer errors, shown with `alt+e` or `/errors`, with a status badge for unseen entries. Optional `internal` diagnostics stream. See [Configuration](user-configuration#diagnostics-block).
 - Optional advisor, model discovery, image input, notifications, and cache statistics. See [Optional features](user-optional-features).
 
 ## Safety
