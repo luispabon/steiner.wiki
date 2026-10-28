@@ -1,18 +1,26 @@
 # Internals
 
-These pages describe implementation mechanics and calibration details. User-facing behavior belongs in the [user documentation](docs-index).
+These pages are the current implementation reference: internal mechanics and design details. User-facing behavior belongs in the [documentation home](docs-index).
 
-- [Configuration](internals-configuration)
-- [Claude subscription](internals-claude-subscription)
+Core runtime (start with Architecture):
+
+- [Architecture](internals-architecture)
 - [Context management](internals-context-management)
-- [Execution modes](internals-execution-modes)
+- [Prompt caching](internals-prompt-caching)
 - [Sub-agent delegation](internals-sub-agent-delegation)
-- [Oneshot](internals-oneshot)
-- [Desktop notifications](internals-desktop-notifications)
-- [Advisor](internals-advisor)
-- [Cache statistics](internals-cache-stats)
-- [LSP](internals-lsp)
-- [MCP](internals-mcp)
+- [Execution modes](internals-execution-modes)
 - [Sandboxing](internals-sandboxing)
+- [Configuration](internals-configuration)
+- [Diagnostics](internals-diagnostics)
+
+Features:
+
+- [Oneshot](internals-oneshot)
+- [Advisor](internals-advisor)
+- [MCP](internals-mcp)
+- [LSP](internals-lsp)
+- [Claude subscription](internals-claude-subscription)
+- [Usage dashboard](internals-usage-dashboard)
+- [Desktop notifications](internals-desktop-notifications)
 
 See [canon drift checks](maintenance-canon-drift-checks) for the maintainer checks that keep orchestration prose aligned with source and prompt consumers.

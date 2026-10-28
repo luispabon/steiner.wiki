@@ -37,9 +37,4 @@ Steiner is a local-first Go coding agent with bounded context and sandboxed exec
 - [Internals](internals-index)
 - [Canon drift checks](maintenance-canon-drift-checks)
 
-## Research
-
-- [Gap report and research milestones](research-gap-report-research-milestones)
-- [Image handling research](research-image-handling)
-
 The GitHub Wiki publishes the user and internals pages for browsing outside the repository.

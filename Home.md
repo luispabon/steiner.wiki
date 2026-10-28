@@ -34,7 +34,6 @@ Press `ctrl+o` or run `/usage` in the interactive TUI to see rate-limit windows 
 - [Documentation home](docs-index)
 - [User documentation](docs-index#user-documentation)
 - [Internals](internals-index)
-- [Research](docs-index#research)
 
 ## Contributing
 
