@@ -1,6 +1,6 @@
 # Usage dashboard internals
 
-User guide: [Subscription usage dashboard](user-usage-dashboard).
+User guide: [Subscription usage dashboard](user-usage#usage-dashboard).
 
 ## Package and wiring
 

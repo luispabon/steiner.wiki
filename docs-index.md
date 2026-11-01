@@ -1,40 +1,44 @@
-# Documentation
-
-Steiner is a local-first Go coding agent with bounded context and sandboxed execution.
+# Manual
 
 ## Get started
 
 - [Installation](user-installation)
-- [Getting started](user-getting-started)
+- [Quickstart](user-quickstart)
 - [Provider and model setup](user-provider-and-model-setup)
 - [Claude subscription](user-claude-subscription)
 
-## User documentation
+## Using Steiner
 
+- [Interactive mode](user-interactive)
 - [CLI reference](user-cli)
-- [Configuration reference](user-configuration)
-- [Built-in tools](user-tools)
-- [Updates](user-updates)
-- [Context management](user-context-management)
 - [Execution modes](user-execution-modes)
+- [Skills](user-skills)
 - [Sub-agent delegation](user-sub-agent-delegation)
-- [Oneshot mode](user-oneshot)
-- [Model enumeration](user-model-enumeration)
-- [Sandboxing](user-sandboxing)
-- [MCP](user-mcp)
-- [LSP](user-lsp)
+- [Oneshot](user-oneshot)
+- [Context management](user-context-management)
 - [Advisor](user-advisor)
 - [Security audit](user-security-audit)
-- [Cache stats](user-cache-stats)
-- [Subscription usage dashboard](user-usage-dashboard)
-- [Optional features](user-optional-features)
+
+## Tools and integrations
+
+- [Built-in tools](user-tools)
+- [MCP](user-mcp)
+- [LSP](user-lsp)
 - [Desktop notifications](user-desktop-notifications)
-- [Images](user-images)
-- [TUI background preferences](user-tui-background)
+
+## Safety
+
+- [Sandboxing](user-sandboxing)
+
+## Usage and cost
+
+- [Usage and cache statistics](user-usage)
+
+## Reference
+
+- [Configuration](user-configuration)
 
 ## Internals and maintenance
 
 - [Internals](internals-index)
 - [Canon drift checks](maintenance-canon-drift-checks)
-
-The GitHub Wiki publishes the user and internals pages for browsing outside the repository.
