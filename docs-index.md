@@ -9,9 +9,9 @@
 
 ## Using Steiner
 
+- [How to work with steiner](user-working-with-steiner)
 - [Interactive mode](user-interactive)
 - [CLI reference](user-cli)
-- [Execution modes](user-execution-modes)
 - [Skills](user-skills)
 - [Sub-agent delegation](user-sub-agent-delegation)
 - [Oneshot](user-oneshot)

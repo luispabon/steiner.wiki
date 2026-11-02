@@ -22,7 +22,7 @@ The model works through tools. Steiner owns each tool's input schema and result 
 | `mcp__<server>__<tool>` | Tools advertised by MCP servers | `mcp.enabled` and the server is enabled | Yes, except in build mode when the server's `approval` is `allow`, or when trusted annotations mark the tool safe |
 | Custom tools | Your own executables declared under `tools:` | Declared in config | No |
 
-See [Sandboxing](user-sandboxing) for what triggers an approval prompt and what approving does, [LSP](user-lsp), [MCP](user-mcp), [Advisor](user-advisor), and [Sub-agent delegation](user-sub-agent-delegation) for the conditional tools, and [Execution modes](user-execution-modes) for plan-mode restrictions.
+See [Sandboxing](user-sandboxing) for what triggers an approval prompt and what approving does, [LSP](user-lsp), [MCP](user-mcp), [Advisor](user-advisor), and [Sub-agent delegation](user-sub-agent-delegation) for the conditional tools, and [Execution modes](user-working-with-steiner#what-each-mode-allows) for plan-mode restrictions.
 
 Sub-agents get a per-type subset of these tools. MCP tools reach children only through `mcp.servers.<name>.sub_agents`.
 
