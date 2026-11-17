@@ -7,6 +7,7 @@ Core runtime (start with Architecture):
 - [Architecture](internals-architecture)
 - [Context management](internals-context-management)
 - [Prompt caching](internals-prompt-caching)
+- [System prompts](internals-system-prompts)
 - [Sub-agent delegation](internals-sub-agent-delegation)
 - [Execution modes](internals-execution-modes)
 - [Sandboxing](internals-sandboxing)
