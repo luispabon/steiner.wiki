@@ -43,3 +43,4 @@
 
 - [Internals](internals-index)
 - [Canon drift checks](maintenance-canon-drift-checks)
+- [Third-party license notices](maintenance-third-party-notices)
