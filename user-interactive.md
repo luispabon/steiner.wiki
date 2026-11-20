@@ -74,7 +74,6 @@ Type `/` in an empty composer to open the overlay of commands and skills. While 
 
 | Command | Purpose | Details |
 |---------|---------|---------|
-| `/cache-stats` | Show prompt cache hit rate stats | [Usage](user-usage) |
 | `/clear` | Start a new, empty session | [Sessions](#sessions) |
 | `/compact [focus]` | Compact the conversation, optionally steering the summary | [Context management](user-context-management) |
 | `/config` | Show the resolved configuration | [Configuration](user-configuration) |
@@ -85,6 +84,7 @@ Type `/` in an empty composer to open the overlay of commands and skills. While 
 | `/ls [path]` | List directory contents | |
 | `/lsp` | Show LSP server status | [LSP](user-lsp) |
 | `/mcp` | Show MCP server status | [MCP](user-mcp) |
+| `/token-stats` | Show token usage statistics | [Usage](user-usage) |
 | `/usage` | Show provider subscription usage (same as `ctrl+o`) | [Usage](user-usage) |
 | `/model [ref]` | Switch the orchestrator model; no argument opens the picker | [Provider and model setup](user-provider-and-model-setup) |
 | `/profile [name]` | Switch the profile for future role assignments; no argument opens the picker | [Provider and model setup](user-provider-and-model-setup) |
