@@ -42,5 +42,7 @@
 ## Internals and maintenance
 
 - [Internals](internals-index)
+- [File search internals](internals-file-search)
+- [Fuzzy matching internals](internals-fuzzy-matching)
 - [Canon drift checks](maintenance-canon-drift-checks)
 - [Third-party license notices](maintenance-third-party-notices)
