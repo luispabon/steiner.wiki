@@ -30,7 +30,7 @@
 
 ## Safety
 
-- [Sandboxing](user-sandboxing)
+- [Sandboxing](user-sandboxing), including [Windows](user-sandboxing#windows)
 
 ## Usage and cost
 
