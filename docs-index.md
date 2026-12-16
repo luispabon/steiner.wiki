@@ -26,6 +26,7 @@
 - [Web search](user-web-search)
 - [MCP](user-mcp)
 - [LSP](user-lsp)
+- [ACP (editor integration)](user-acp)
 - [Desktop notifications](user-desktop-notifications)
 
 ## Safety
@@ -43,6 +44,7 @@
 ## Internals and maintenance
 
 - [Internals](internals-index)
+- [ACP internals](internals-acp)
 - [File search internals](internals-file-search)
 - [Fuzzy matching internals](internals-fuzzy-matching)
 - [Canon drift checks](maintenance-canon-drift-checks)

@@ -20,6 +20,7 @@ Features:
 - [Advisor](internals-advisor)
 - [MCP](internals-mcp)
 - [LSP](internals-lsp)
+- [ACP](internals-acp)
 - [Claude subscription](internals-claude-subscription)
 - [Usage dashboard](internals-usage-dashboard)
 - [Desktop notifications](internals-desktop-notifications)
